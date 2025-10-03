@@ -66,14 +66,14 @@ export default function Contact() {
           <div className="flex flex-col items-center justify-between space-y-8">
             <div className="h-64 w-full overflow-hidden rounded-lg shadow-lg">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d234052.2631526019!2d-46.80687130234769!3d-23.55941394208207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2sS%C3%A3o%20Paulo%2C%20State%20of%20S%C3%A3o%20Paulo!5e0!3m2!1sen!2sbr!4v1689283401234!5m2!1sen!2sbr"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59235.33234958322!2d-40.8693355513672!3d-14.865666300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x744048553655381%3A0x8b0497f1857c5a69!2sVit%C3%B3ria%20da%20Conquista%2C%20State%20of%20Bahia!5e0!3m2!1sen!2sbr!4v1700000000000!5m2!1sen!2sbr"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen={false}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Mapa de São Paulo"
+                title="Mapa de Vitória da Conquista"
               ></iframe>
             </div>
             <div className="space-y-4 text-center">
