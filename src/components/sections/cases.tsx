@@ -31,19 +31,19 @@ export default function Cases() {
     <section id="casos" className="w-full py-24 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            <AnimateOnScroll animationClassName="animate-fade-in-up">
+            <AnimateOnScroll animationClassName="">
                 <h2 className="text-4xl font-headline font-black tracking-tighter sm:text-5xl md:text-6xl">
                     Resgates Reais
                 </h2>
             </AnimateOnScroll>
-            <AnimateOnScroll animationClassName="animate-fade-in-up" delay={200}>
+            <AnimateOnScroll animationClassName="" delay={200}>
                 <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                     Veja nossa equipe em ação. Cada imagem conta uma história de um problema resolvido e um cliente satisfeito.
                 </p>
             </AnimateOnScroll>
         </div>
 
-        <AnimateOnScroll animationClassName="animate-fade-in-up" delay={300}>
+        <AnimateOnScroll animationClassName="" delay={300}>
             <div className="my-12 flex items-center justify-center gap-2 overflow-x-auto pb-2">
                 {categories.map(category => (
                 <Button
@@ -66,7 +66,7 @@ export default function Cases() {
             caseItem.image && (
               <AnimateOnScroll
                 key={caseItem.id}
-                animationClassName="animate-zoom-in"
+                animationClassName=""
                 delay={index * 100}
                 className="group relative block h-full min-h-[300px] w-full overflow-hidden rounded-lg shadow-lg"
               >

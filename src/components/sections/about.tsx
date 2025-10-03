@@ -26,17 +26,17 @@ export default function About() {
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-24">
           <div className="flex flex-col justify-center space-y-6">
-            <AnimateOnScroll animationClassName="animate-fade-in-up">
+            <AnimateOnScroll animationClassName="">
               <h2 className="text-4xl font-headline font-black tracking-tighter text-primary sm:text-5xl md:text-6xl">
                 Seu Resgate Confiável em São Paulo
               </h2>
             </AnimateOnScroll>
-            <AnimateOnScroll animationClassName="animate-fade-in-up" delay={200}>
+            <AnimateOnScroll animationClassName="" delay={200}>
               <p className="max-w-[600px] text-foreground/80 md:text-xl/relaxed">
                 Desde 2010, Resgate SP Expresso tem sido a referência em socorro veicular na grande São Paulo. Com mais de 10.000 resgates bem-sucedidos, nossa missão é oferecer tranquilidade e segurança nos momentos mais difíceis. Nossa equipe é treinada para lidar com qualquer situação, de uma simples pane seca a acidentes complexos, garantindo que você e seu veículo estejam em boas mãos.
               </p>
             </AnimateOnScroll>
-            <AnimateOnScroll animationClassName="animate-fade-in-up" delay={400}>
+            <AnimateOnScroll animationClassName="" delay={400}>
                 <WhatsAppCta text="Fale com um Especialista" />
             </AnimateOnScroll>
           </div>
@@ -44,7 +44,7 @@ export default function About() {
             {features.map((feature, index) => (
               <AnimateOnScroll
                 key={feature.title}
-                animationClassName="animate-fade-in-right"
+                animationClassName=""
                 delay={index * 150}
                 className="flex items-start gap-4 group"
               >

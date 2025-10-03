@@ -35,12 +35,12 @@ export default function Services() {
     <section id="servicos" className="w-full py-24 sm:py-32 bg-secondary">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            <AnimateOnScroll animationClassName="animate-fade-in-up">
+            <AnimateOnScroll animationClassName="">
                 <h2 className="text-4xl font-headline font-black tracking-tighter sm:text-5xl md:text-6xl">
                     Nossos Serviços
                 </h2>
             </AnimateOnScroll>
-             <AnimateOnScroll animationClassName="animate-fade-in-up" delay={200}>
+             <AnimateOnScroll animationClassName="" delay={200}>
                 <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed">
                     Oferecemos uma gama completa de serviços de reboque para atender qualquer necessidade, a qualquer hora.
                 </p>
@@ -49,7 +49,7 @@ export default function Services() {
         <div className="mx-auto mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service, index) => (
             service.image && (
-              <AnimateOnScroll key={service.title} animationClassName="animate-fade-in-up" delay={index * 100}>
+              <AnimateOnScroll key={service.title} animationClassName="" delay={index * 100}>
                 <Card className="h-full transform-gpu overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                     <CardHeader>
                         <div className="mb-4 flex items-center gap-4">

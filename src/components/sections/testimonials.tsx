@@ -37,12 +37,12 @@ export default function Testimonials() {
     <section id="depoimentos" className="w-full bg-card py-24 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            <AnimateOnScroll animationClassName="animate-fade-in-up">
+            <AnimateOnScroll animationClassName="">
                 <h2 className="text-4xl font-headline font-black tracking-tighter sm:text-5xl md:text-6xl">
                     O Que Nossos Clientes Dizem
                 </h2>
             </AnimateOnScroll>
-            <AnimateOnScroll animationClassName="animate-fade-in-up" delay={200}>
+            <AnimateOnScroll animationClassName="" delay={200}>
                 <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed">
                     A satisfação de quem confia em nosso trabalho é nossa maior recompensa.
                 </p>
@@ -51,7 +51,7 @@ export default function Testimonials() {
         <div className="mx-auto mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             testimonial.avatar && (
-              <AnimateOnScroll key={testimonial.name} animationClassName="animate-fade-in-up" delay={index * 150}>
+              <AnimateOnScroll key={testimonial.name} animationClassName="" delay={index * 150}>
                 <Card className="h-full border-2 border-primary/20 bg-background shadow-lg">
                   <CardContent className="flex h-full flex-col justify-between p-6">
                     <blockquote className="text-lg italic text-foreground/90">
@@ -75,7 +75,7 @@ export default function Testimonials() {
           ))}
         </div>
         <div className="mt-16 text-center">
-            <AnimateOnScroll animationClassName="animate-zoom-in" delay={300}>
+            <AnimateOnScroll animationClassName="" delay={300}>
                 <WhatsAppCta text="Seja nosso próximo cliente satisfeito!" />
             </AnimateOnScroll>
         </div>

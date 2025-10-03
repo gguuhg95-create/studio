@@ -15,7 +15,7 @@ export default function Hero() {
         <img
           src={heroImage.imageUrl}
           alt={heroImage.description}
-          className="h-full w-full object-cover animate-hero-zoom"
+          className="h-full w-full object-cover"
           data-ai-hint={heroImage.imageHint}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-primary/30" />
@@ -26,7 +26,7 @@ export default function Hero() {
             animationClassName="animate-fade-in-up"
             className="rounded-xl bg-black/20 p-8 backdrop-blur-sm"
         >
-            <Badge variant="secondary" className="mb-4 text-sm animate-pulse">
+            <Badge variant="secondary" className="mb-4 text-sm">
                 Atendimento 24 Horas
             </Badge>
             <h1 className="font-headline text-5xl font-black tracking-tighter sm:text-7xl lg:text-8xl">
@@ -37,7 +37,7 @@ export default function Hero() {
                 Pane ou acidente em São Paulo? Oferecemos cobertura total e chegamos até você com agilidade e segurança.
             </p>
             <div className="mt-8">
-                <WhatsAppCta text="Chamar Guincho Agora" className="animate-bounce-cta" />
+                <WhatsAppCta text="Chamar Guincho Agora" />
             </div>
         </AnimateOnScroll>
       </div>

@@ -52,20 +52,20 @@ export default function Contact() {
     <section id="contato" className="w-full py-24 sm:py-32 bg-secondary">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <AnimateOnScroll animationClassName="animate-fade-in-up">
+          <AnimateOnScroll animationClassName="">
             <h2 className="text-4xl font-headline font-black tracking-tighter text-primary sm:text-5xl md:text-6xl">
               Chame um Guincho Agora
             </h2>
           </AnimateOnScroll>
-          <AnimateOnScroll animationClassName="animate-fade-in-up" delay={200}>
+          <AnimateOnScroll animationClassName="" delay={200}>
             <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed">
               Preencha o formulário para uma resposta rápida ou clique no botão para chamar no WhatsApp imediatamente.
             </p>
           </AnimateOnScroll>
         </div>
         <div className="mx-auto mt-16 grid max-w-5xl gap-12 lg:grid-cols-2 lg:gap-16">
-          <AnimateOnScroll animationClassName="animate-fade-in-right" className="space-y-8">
-            <div className={cn('rounded-lg border bg-card p-8 shadow-sm', formState.isSubmitted && !formState.isValid && 'animate-shake')}>
+          <AnimateOnScroll animationClassName="" className="space-y-8">
+            <div className={cn('rounded-lg border bg-card p-8 shadow-sm')}>
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <FormField
@@ -124,7 +124,7 @@ export default function Contact() {
               </Form>
             </div>
           </AnimateOnScroll>
-          <AnimateOnScroll animationClassName="animate-fade-in-up" delay={200} className="flex flex-col justify-between space-y-8">
+          <AnimateOnScroll animationClassName="" delay={200} className="flex flex-col justify-between space-y-8">
             <div className="h-64 w-full overflow-hidden rounded-lg shadow-lg">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d234052.2631526019!2d-46.80687130234769!3d-23.55941394208207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2sS%C3%A3o%20Paulo%2C%20State%20of%20S%C3%A3o%20Paulo!5e0!3m2!1sen!2sbr!4v1689283401234!5m2!1sen!2sbr"
