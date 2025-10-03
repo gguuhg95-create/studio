@@ -12,7 +12,7 @@ const navLinks = [
     { href: '#contato', label: 'Contato' },
 ];
 
-const WHATSAPP_NUMBER = "5511999999999";
+const WHATSAPP_NUMBER = "5575988092648";
 const WHATSAPP_MESSAGE = "Olá! Tenho uma emergência e preciso de um guincho agora!";
 
 export default function Header() {

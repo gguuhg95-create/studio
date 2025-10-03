@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 
-const WHATSAPP_NUMBER = "5511999999999"; // Replace with your number
+const WHATSAPP_NUMBER = "5575988092648"; // Replace with your number
 const WHATSAPP_MESSAGE = "Olá! Tenho uma emergência e preciso de um guincho agora!"; // Pre-filled message
 
 const WhatsAppIcon = () => (
