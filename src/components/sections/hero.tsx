@@ -2,19 +2,24 @@
 
 import WhatsAppCta from '../whatsapp-cta';
 import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Hero() {
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
+  
   return (
     <section id="home" className="relative h-[100vh] w-full flex items-center justify-center text-white overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <Image
-          src="/images/hero-background.jpg"
-          alt="Guincho de emergência à noite em uma rua da cidade"
-          fill
-          priority
-          className="object-cover"
-          data-ai-hint="tow truck emergency"
-        />
+        {heroImage && (
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                priority
+                className="object-cover"
+                data-ai-hint={heroImage.imageHint}
+            />
+        )}
         <div className="absolute inset-0 bg-black/60"></div>
       </div>
 

@@ -49,7 +49,7 @@ export default function Testimonials() {
             </div>
         </div>
         <div className="mx-auto mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {testimonials.map((testimonial, index) => (
+          {testimonials.map((testimonial) => (
             testimonial.avatar && (
               <div key={testimonial.name}>
                 <Card className="h-full border-2 border-primary/20 bg-background shadow-lg">
@@ -60,7 +60,7 @@ export default function Testimonials() {
                     <div className="mt-6 flex items-center justify-between">
                         <div className="flex items-center gap-4">
                             <Avatar>
-                                <Image src={testimonial.avatar.imageUrl} alt={testimonial.avatar.description} data-ai-hint={testimonial.avatar.imageHint} className="aspect-square h-full w-full" loading="lazy" width={40} height={40}/>
+                                <Image src={testimonial.avatar.imageUrl} alt={testimonial.avatar.description} data-ai-hint={testimonial.avatar.imageHint} className="aspect-square h-full w-full" loading="lazy" width={100} height={100}/>
                                 <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                             </Avatar>
                             <span className="font-semibold">{testimonial.name}</span>

@@ -47,7 +47,7 @@ export default function Services() {
             </div>
         </div>
         <div className="mx-auto mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {services.map((service, index) => (
+          {services.map((service) => (
             service.image && (
               <div key={service.title}>
                 <Card className="h-full transform-gpu overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
@@ -63,8 +63,8 @@ export default function Services() {
                                 className="h-full w-full object-cover"
                                 data-ai-hint={service.image.imageHint}
                                 loading="lazy"
-                                width={278}
-                                height={160}
+                                width={600}
+                                height={400}
                             />
                         </div>
                     </CardHeader>

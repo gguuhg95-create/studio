@@ -3,49 +3,49 @@
     {
       "id": "hero-background",
       "description": "A tow truck at night on a city street, conveying a sense of emergency and readiness.",
-      "imageUrl": "/images/hero-background.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1647649640674-e2d270dcf5cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0b3clMjB0cnVjayUyMG5pZ2h0fGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tow truck night"
     },
     {
       "id": "service-basic",
       "description": "Illustration of a car with a breakdown.",
-      "imageUrl": "/images/service-basic.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1642967773719-1fd6b6fa02c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXIlMjBicmVha2Rvd258ZW58MHx8fHwxNzU5NDYxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "car breakdown"
     },
     {
       "id": "service-emergency",
       "description": "A roadside assistance scene.",
-      "imageUrl": "/images/service-emergency.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1742069028375-e092eff0cc3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyb2Fkc2lkZSUyMGFzc2lzdGFuY2V8ZW58MHx8fHwxNzU5NDYxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "roadside assistance"
     },
     {
       "id": "service-heavy",
       "description": "A heavy-duty truck being towed.",
-      "imageUrl": "/images/service-heavy.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1616432043562-3671ea2e5242?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWF2eSUyMHRydWNrfGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "heavy truck"
     },
     {
       "id": "service-highway",
       "description": "A rescue operation on a highway.",
-      "imageUrl": "/images/service-highway.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1699669994720-da2d2d5bcead?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoaWdod2F5JTIwcmVzY3VlfGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "highway rescue"
     },
     {
       "id": "testimonial-avatar-1",
       "description": "Avatar of Pedro.",
-      "imageUrl": "/images/testimonial-avatar-1.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc1OTQxNTUyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person smiling"
     },
     {
       "id": "testimonial-avatar-2",
       "description": "Avatar of Maria.",
-      "imageUrl": "/images/testimonial-avatar-2.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1711645169736-53327e726205?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU5NDU5NjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman smiling"
     },
     {
       "id": "testimonial-avatar-3",
       "description": "Avatar of João.",
-      "imageUrl": "/images/testimonial-avatar-3.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTk0NzE4Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "man portrait"
     }
   ]
