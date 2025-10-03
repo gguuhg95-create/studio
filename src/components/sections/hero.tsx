@@ -19,33 +19,16 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 flex flex-col items-center justify-center text-center p-4">
-          <h1 className="font-headline text-5xl sm:text-6xl md:text-7xl font-bold animate-fade-in-up" style={{ animationDelay: '0.5s' }}>
+          <h1 className="font-headline text-5xl sm:text-6xl md:text-7xl font-bold">
             Guincho 24h em 30min
           </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg sm:text-xl text-neutral-200 animate-fade-in-up" style={{ animationDelay: '0.7s' }}>
+          <p className="mx-auto mt-4 max-w-2xl text-lg sm:text-xl text-neutral-200">
             Pane ou acidente em SP? Cobertura total, rápida e segura. Chegamos até você.
           </p>
-          <div className="mt-8 w-full flex justify-center animate-fade-in-up" style={{ animationDelay: '0.9s' }}>
+          <div className="mt-8 w-full flex justify-center">
             <WhatsAppCta text="Chamar Guincho Agora" className="w-full sm:w-auto transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl" />
           </div>
       </div>
-
-      <style jsx>{`
-        @keyframes fade-in-up {
-          from {
-            opacity: 0;
-            transform: translateY(20px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-        .animate-fade-in-up {
-          animation: fade-in-up 0.7s ease-out forwards;
-          opacity: 0;
-        }
-      `}</style>
     </section>
   );
 }
