@@ -111,8 +111,8 @@ export default {
           'to': { opacity: '1', transform: 'scale(1)' },
         },
         'hero-zoom': {
-          'from': { transform: 'scale(1)' },
-          'to': { transform: 'scale(1.05)' },
+          'from': { transform: 'scale(1.05)' },
+          'to': { transform: 'scale(1)' },
         }
       },
       animation: {
@@ -123,7 +123,7 @@ export default {
         'fade-in-up': 'fade-in-up 0.7s ease-out forwards',
         'fade-in-right': 'fade-in-right 0.7s ease-out forwards',
         'zoom-in': 'zoom-in 0.5s ease-out forwards',
-        'hero-zoom': 'hero-zoom 15s ease-out infinite alternate-reverse forwards',
+        'hero-zoom': 'hero-zoom 15s ease-out infinite alternate',
       },
     },
   },
