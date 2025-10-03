@@ -8,7 +8,7 @@ export default function Hero() {
     <section id="home" className="relative h-[100vh] w-full flex items-center justify-center text-white overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1571995875007-2bd37f10c4b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0b3clMjB0cnVjayUyMG5pZ2h0fGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1920"
+          src="/images/hero-background.jpg"
           alt="Guincho de emergência à noite em uma rua da cidade"
           fill
           priority

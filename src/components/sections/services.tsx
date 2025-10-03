@@ -63,7 +63,8 @@ export default function Services() {
                                 className="h-full w-full object-cover"
                                 data-ai-hint={service.image.imageHint}
                                 loading="lazy"
-                                fill
+                                width={278}
+                                height={160}
                             />
                         </div>
                     </CardHeader>
