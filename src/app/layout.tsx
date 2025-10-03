@@ -8,7 +8,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Head from 'next/head';
 
 export const metadata: Metadata = {
-  title: 'Resgate SP Expresso - Guincho 24h em São Paulo',
+  title: 'Expresso Guincho - Guincho 24h em São Paulo',
   description: 'Resgate rápido de veículos em São Paulo. Atendimento 24 horas, chegamos em até 30 minutos. Guincho para panes, acidentes e mais.',
   keywords: 'guincho 24h, guincho sp, resgate de veículos, socorro mecânico, reboque sp'
 };
@@ -32,26 +32,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
   return (
     <html lang="pt-BR">
-       <Head>
-        <style>{`
-          @keyframes slide-in-bottom {
-            0% {
-              transform: translateY(20px);
-              opacity: 0;
-            }
-            100% {
-              transform: translateY(0);
-              opacity: 1;
-            }
-          }
-          .animate-slide-in-bottom {
-            animation: slide-in-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
-          }
-        `}</style>
-      </Head>
       <body className={cn("font-body antialiased", montserrat.variable, openSans.variable)}>
         <main>{children}</main>
         <Footer />

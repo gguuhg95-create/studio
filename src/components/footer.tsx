@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="flex flex-col items-start gap-4">
           <Link href="/" className="flex items-center gap-2 text-xl font-bold font-headline text-primary">
             <Siren className="h-7 w-7" />
-            Resgate SP Expresso
+            Expresso Guincho
           </Link>
           <p className="text-sm">
             Seu parceiro de confiança para resgates veiculares em São Paulo, 24 horas por dia.
@@ -35,7 +35,7 @@ export default function Footer() {
       </div>
       <div className="border-t bg-muted text-muted-foreground">
         <div className="container mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 px-4 py-4 text-sm sm:flex-row md:px-6">
-          <p>&copy; {currentYear} Resgate SP Expresso. Todos os direitos reservados.</p>
+          <p>&copy; {currentYear} Expresso Guincho. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>

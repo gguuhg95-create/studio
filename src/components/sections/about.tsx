@@ -32,7 +32,7 @@ export default function About() {
             </div>
             <div>
               <p className="max-w-[600px] text-foreground/80 md:text-xl/relaxed">
-                Desde 2010, Resgate SP Expresso tem sido a referência em socorro veicular na grande São Paulo. Com mais de 10.000 resgates bem-sucedidos, nossa missão é oferecer tranquilidade e segurança nos momentos mais difíceis. Nossa equipe é treinada para lidar com qualquer situação, de uma simples pane seca a acidentes complexos, garantindo que você e seu veículo estejam em boas mãos.
+                Desde 2010, Expresso Guincho tem sido a referência em socorro veicular na grande São Paulo. Com mais de 10.000 resgates bem-sucedidos, nossa missão é oferecer tranquilidade e segurança nos momentos mais difíceis. Nossa equipe é treinada para lidar com qualquer situação, de uma simples pane seca a acidentes complexos, garantindo que você e seu veículo estejam em boas mãos.
               </p>
             </div>
             <div>
