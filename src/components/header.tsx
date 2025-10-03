@@ -13,7 +13,15 @@ const navLinks = [
     { href: '#contato', label: 'Contato' },
 ];
 
+const WHATSAPP_NUMBER = "5511999999999";
+const WHATSAPP_MESSAGE = "Olá! Tenho uma emergência e preciso de um guincho agora!";
+
 export default function Header() {
+    const handleWhatsAppClick = () => {
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
+        window.open(url, '_blank');
+    };
+
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
@@ -33,8 +41,8 @@ export default function Header() {
         </nav>
 
         <div className="hidden md:flex">
-            <Button asChild size="sm" variant="outline">
-                <Link href="#contato">CONTATO</Link>
+            <Button onClick={handleWhatsAppClick} size="sm" variant="outline">
+                CONTATO
             </Button>
         </div>
 
@@ -61,8 +69,8 @@ export default function Header() {
                     </SheetClose>
                   ))}
                 </nav>
-                <Button asChild>
-                    <Link href="#contato">CONTATO</Link>
+                <Button onClick={handleWhatsAppClick}>
+                    CONTATO
                 </Button>
               </div>
             </SheetContent>
