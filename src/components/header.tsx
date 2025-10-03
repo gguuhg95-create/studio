@@ -8,7 +8,6 @@ import { Button } from './ui/button';
 const navLinks = [
     { href: '#sobre', label: 'Sobre Nós' },
     { href: '#servicos', label: 'Serviços' },
-    { href: '#casos', label: 'Casos' },
     { href: '#depoimentos', label: 'Depoimentos' },
     { href: '#contato', label: 'Contato' },
 ];
