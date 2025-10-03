@@ -15,8 +15,7 @@ export default function Hero() {
           className="object-cover"
           data-ai-hint="tow truck emergency"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#DC2626] via-[#F59E0B] to-transparent opacity-70"></div>
-        <div className="absolute inset-0 bg-black/30"></div>
+        <div className="absolute inset-0 bg-black/60"></div>
       </div>
 
       <div className="relative z-10 flex flex-col items-center justify-center text-center p-4">
