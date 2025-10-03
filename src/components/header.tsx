@@ -2,7 +2,6 @@
 
 import Link from 'next/link';
 import { Siren, Menu } from 'lucide-react';
-import WhatsAppCta from './whatsapp-cta';
 import { Sheet, SheetContent, SheetTrigger, SheetClose } from './ui/sheet';
 import { Button } from './ui/button';
 
@@ -34,7 +33,9 @@ export default function Header() {
         </nav>
 
         <div className="hidden md:flex">
-            <WhatsAppCta text="Chamar Guincho Agora" size="sm" />
+            <Button asChild size="sm" variant="outline">
+                <Link href="#contato">CONTATO</Link>
+            </Button>
         </div>
 
         <div className="md:hidden flex-1 flex justify-end">
@@ -60,7 +61,9 @@ export default function Header() {
                     </SheetClose>
                   ))}
                 </nav>
-                <WhatsAppCta text="Chamar Guincho Agora" />
+                <Button asChild>
+                    <Link href="#contato">CONTATO</Link>
+                </Button>
               </div>
             </SheetContent>
           </Sheet>
