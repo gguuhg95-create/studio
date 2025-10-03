@@ -49,7 +49,7 @@ export default function Testimonials() {
                 </p>
             </AnimateOnScroll>
         </div>
-        <div className="mx-auto mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div className="mx-auto mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             testimonial.avatar && (
               <AnimateOnScroll key={testimonial.name} animationClassName="animate-fade-in-up" delay={index * 150}>
