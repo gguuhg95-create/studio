@@ -30,7 +30,7 @@ export default function Footer() {
         </div>
         <div className="flex flex-col items-start gap-4 md:items-end">
           <h3 className="font-semibold tracking-wider uppercase">Emergência?</h3>
-          <WhatsAppCta text="Chame Pelo WhatsApp" size="default" />
+          <WhatsAppCta text="Chamar Guincho Agora" size="default" />
         </div>
       </div>
       <div className="border-t bg-muted text-muted-foreground">

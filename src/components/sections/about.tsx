@@ -36,7 +36,7 @@ export default function About() {
               </p>
             </div>
             <div>
-                <WhatsAppCta text="Fale com um Especialista" />
+                <WhatsAppCta text="Chamar Guincho Agora" />
             </div>
           </div>
           <div className="space-y-8">

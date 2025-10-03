@@ -1,6 +1,6 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Star } from 'lucide-react';
 import WhatsAppCta from '../whatsapp-cta';
 import Image from 'next/image';
@@ -75,7 +75,7 @@ export default function Testimonials() {
         </div>
         <div className="mt-16 text-center">
             <div>
-                <WhatsAppCta text="Seja nosso próximo cliente satisfeito!" />
+                <WhatsAppCta text="Chamar Guincho Agora" />
             </div>
         </div>
       </div>
