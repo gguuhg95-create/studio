@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A tow truck at night on a city street, conveying a sense of emergency and readiness.",
+      "imageUrl": "https://images.unsplash.com/photo-1571995875007-2bd37f10c4b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0b3clMjB0cnVjayUyMG5pZ2h0fGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tow truck night"
+    },
+    {
+      "id": "service-basic",
+      "description": "Illustration of a car with a breakdown.",
+      "imageUrl": "https://images.unsplash.com/photo-1596921368667-58ca20ac44dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXIlMjBicmVha2Rvd258ZW58MHx8fHwxNzU5NDYxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car breakdown"
+    },
+    {
+      "id": "service-emergency",
+      "description": "A roadside assistance scene.",
+      "imageUrl": "https://images.unsplash.com/photo-1742069029211-44d5c98b2514?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyb2Fkc2lkZSUyMGFzc2lzdGFuY2V8ZW58MHx8fHwxNzU5NDYxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "roadside assistance"
+    },
+    {
+      "id": "service-heavy",
+      "description": "A heavy-duty truck being towed.",
+      "imageUrl": "https://images.unsplash.com/photo-1682033239272-6b60b828a9a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWF2eSUyMHRydWNrfGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heavy truck"
+    },
+    {
+      "id": "service-highway",
+      "description": "A rescue operation on a highway.",
+      "imageUrl": "https://images.unsplash.com/photo-1676958548356-713453443737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoaWdod2F5JTIwcmVzY3VlfGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "highway rescue"
+    },
+    {
+      "id": "case-1",
+      "description": "A car being carefully lifted by a tow truck.",
+      "imageUrl": "https://images.unsplash.com/photo-1510924014959-7e1849088bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0b3clMjByZXNjdWV8ZW58MHx8fHwxNzU5NDYxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tow rescue"
+    },
+    {
+      "id": "case-2",
+      "description": "A tow truck operating in an urban environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1708609878700-e29494a2080e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1cmJhbiUyMHJlc2N1ZXxlbnwwfHx8fDE3NTk0NjEyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban rescue"
+    },
+    {
+      "id": "case-3",
+      "description": "Aftermath of a minor car accident with a tow truck present.",
+      "imageUrl": "https://images.unsplash.com/photo-1673187139233-a574680b06f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXIlMjBhY2NpZGVudHxlbnwwfHx8fDE3NTk0NjEyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car accident"
+    },
+    {
+      "id": "case-4",
+      "description": "Towing a heavy vehicle.",
+      "imageUrl": "https://images.unsplash.com/photo-1742755526929-f584b6305e56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoZWF2eSUyMHRvd2luZ3xlbnwwfHx8fDE3NTk0NjEyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heavy towing"
+    },
+    {
+      "id": "case-5",
+      "description": "A vehicle being towed on a highway.",
+      "imageUrl": "https://images.unsplash.com/photo-1665916854616-0699e22195ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoaWdod2F5JTIwdG93fGVufDB8fHx8MTc1OTQ2MTI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "highway tow"
+    },
+    {
+      "id": "case-6",
+      "description": "A light vehicle being prepared for towing.",
+      "imageUrl": "https://images.unsplash.com/photo-1717309292939-107a31c9d87d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaWdodCUyMHZlaGljbGV8ZW58MHx8fHwxNzU5NDYxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "light vehicle"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Avatar of Pedro.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc1OTQxNTUyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Avatar of Maria.",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc1OTQ1OTY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Avatar of João.",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkzNjQ5MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    }
+  ]
 }
