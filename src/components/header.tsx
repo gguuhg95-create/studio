@@ -22,7 +22,7 @@ export default function Header() {
             <span className="hidden sm:inline">Resgate SP Expresso</span>
             </Link>
         </div>
-        <nav className="hidden items-center justify-center gap-6 text-sm md:flex flex-1">
+        <nav className="hidden items-center justify-center gap-6 text-sm md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
