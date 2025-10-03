@@ -1,7 +1,6 @@
 "use client";
 
 import WhatsAppCta from '../whatsapp-cta';
-import { Badge } from '../ui/badge';
 import Image from 'next/image';
 
 export default function Hero() {
@@ -21,10 +20,6 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 flex flex-col items-center justify-center text-center p-4">
-        <div className="bg-black/20 backdrop-blur-md p-6 sm:p-10 rounded-xl shadow-lg">
-          <Badge variant="secondary" className="mb-4 animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
-            Atendimento 24h/7
-          </Badge>
           <h1 className="font-headline text-5xl sm:text-6xl md:text-7xl font-bold animate-fade-in-up" style={{ animationDelay: '0.5s' }}>
             Guincho 24h em 30min
           </h1>
@@ -34,7 +29,6 @@ export default function Hero() {
           <div className="mt-8 w-full flex justify-center animate-fade-in-up" style={{ animationDelay: '0.9s' }}>
             <WhatsAppCta text="Chamar Guincho Agora" className="w-full sm:w-auto transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl" />
           </div>
-        </div>
       </div>
 
       <style jsx>{`
