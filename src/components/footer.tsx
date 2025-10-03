@@ -34,9 +34,8 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t bg-muted text-muted-foreground">
-        <div className="container mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-sm sm:flex-row md:px-6">
+        <div className="container mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 px-4 py-4 text-sm sm:flex-row md:px-6">
           <p>&copy; {currentYear} Resgate SP Expresso. Todos os direitos reservados.</p>
-          <p>Desenvolvido com ❤️</p>
         </div>
       </div>
     </footer>
