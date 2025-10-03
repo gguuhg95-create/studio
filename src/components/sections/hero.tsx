@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import WhatsAppCta from '../whatsapp-cta';
 import { Badge } from '../ui/badge';
@@ -12,12 +11,11 @@ export default function Hero() {
   return (
     <section id="home" className="relative h-screen w-full">
       <div className="absolute inset-0">
-        <Image
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
           src={heroImage.imageUrl}
           alt={heroImage.description}
-          fill
-          priority
-          className="object-cover animate-hero-zoom"
+          className="h-full w-full object-cover animate-hero-zoom"
           data-ai-hint={heroImage.imageHint}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-primary/30" />

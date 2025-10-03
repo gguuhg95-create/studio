@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
@@ -61,7 +60,8 @@ export default function Testimonials() {
                     <div className="mt-6 flex items-center justify-between">
                         <div className="flex items-center gap-4">
                             <Avatar>
-                                <AvatarImage src={testimonial.avatar.imageUrl} alt={testimonial.avatar.description} data-ai-hint={testimonial.avatar.imageHint} />
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img src={testimonial.avatar.imageUrl} alt={testimonial.avatar.description} data-ai-hint={testimonial.avatar.imageHint} className="aspect-square h-full w-full" loading="lazy" />
                                 <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                             </Avatar>
                             <span className="font-semibold">{testimonial.name}</span>

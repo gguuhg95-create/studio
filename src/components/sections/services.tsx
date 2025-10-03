@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { AnimateOnScroll } from '../animate-on-scroll';
@@ -58,13 +57,13 @@ export default function Services() {
                             <CardTitle className="text-xl font-bold">{service.title}</CardTitle>
                         </div>
                         <div className="relative h-40 w-full overflow-hidden rounded-md">
-                            <Image
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
                                 src={service.image.imageUrl}
                                 alt={service.image.description}
-                                fill
-                                className="object-cover"
+                                className="h-full w-full object-cover"
                                 data-ai-hint={service.image.imageHint}
-                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                                loading="lazy"
                             />
                         </div>
                     </CardHeader>

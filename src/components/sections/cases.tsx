@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from 'react';
-import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -71,13 +70,13 @@ export default function Cases() {
                 delay={index * 100}
                 className="group relative block h-full min-h-[300px] w-full overflow-hidden rounded-lg shadow-lg"
               >
-                <Image
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
                   src={caseItem.image.imageUrl}
                   alt={caseItem.image.description}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
                   data-ai-hint={caseItem.image.imageHint}
+                  loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent transition-opacity duration-300 group-hover:from-black/80" />
                 <div className="absolute bottom-0 left-0 p-6">
