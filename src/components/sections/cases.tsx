@@ -1,13 +1,8 @@
 "use client";
 
-import { useState } from 'react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Button } from '@/components/ui/button';
-import { cn } from '@/lib/utils';
 import { AnimateOnScroll } from '../animate-on-scroll';
 import { Badge } from '../ui/badge';
-
-type Category = 'Todos' | 'Leve' | 'Pesado' | 'Rodoviário';
 
 const allCases = [
   { id: 'case-1', category: 'Leve', image: PlaceHolderImages.find(img => img.id === 'case-1') },
@@ -18,19 +13,12 @@ const allCases = [
   { id: 'case-6', category: 'Leve', image: PlaceHolderImages.find(img => img.id === 'case-6') },
 ].filter(c => c.image);
 
-const categories: Category[] = ['Todos', 'Leve', 'Pesado', 'Rodoviário'];
 
 export default function Cases() {
-  const [activeCategory, setActiveCategory] = useState<Category>('Todos');
-
-  const filteredCases = activeCategory === 'Todos'
-    ? allCases
-    : allCases.filter(c => c.category === activeCategory);
-
   return (
     <section id="casos" className="w-full py-24 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center space-y-4 text-center">
+        <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
             <AnimateOnScroll animationClassName="">
                 <h2 className="text-4xl font-headline font-black tracking-tighter sm:text-5xl md:text-6xl">
                     Resgates Reais
@@ -43,26 +31,8 @@ export default function Cases() {
             </AnimateOnScroll>
         </div>
 
-        <AnimateOnScroll animationClassName="" delay={300}>
-            <div className="my-12 flex items-center justify-center gap-2 overflow-x-auto pb-2">
-                {categories.map(category => (
-                <Button
-                    key={category}
-                    variant={activeCategory === category ? 'default' : 'outline'}
-                    onClick={() => setActiveCategory(category)}
-                    className={cn(
-                        'rounded-full',
-                         activeCategory === category ? 'bg-primary text-primary-foreground' : 'bg-card'
-                    )}
-                >
-                    {category}
-                </Button>
-                ))}
-            </div>
-        </AnimateOnScroll>
-
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
-          {filteredCases.map((caseItem, index) => (
+          {allCases.map((caseItem, index) => (
             caseItem.image && (
               <AnimateOnScroll
                 key={caseItem.id}
