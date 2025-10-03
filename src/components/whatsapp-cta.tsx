@@ -18,7 +18,7 @@ export default function WhatsAppCta({ text, size, className }: { text: string; s
   };
 
   return (
-    <Button onClick={handleWhatsAppClick} size={size || 'lg'} className={`bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg hover:shadow-xl transition-shadow ${className}`}>
+    <Button onClick={handleWhatsAppClick} size={size || 'lg'} className={`bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg hover:shadow-xl transition-shadow font-bold text-lg ${className}`}>
       <WhatsAppIcon />
       {text}
     </Button>
