@@ -1,7 +1,7 @@
+import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import WhatsAppCta from '../whatsapp-cta';
 import { Badge } from '../ui/badge';
-import { AnimateOnScroll } from '../animate-on-scroll';
 
 export default function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
@@ -11,19 +11,19 @@ export default function Hero() {
   return (
     <section id="home" className="relative h-screen w-full">
       <div className="absolute inset-0">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Image
           src={heroImage.imageUrl}
           alt={heroImage.description}
           className="h-full w-full object-cover"
           data-ai-hint={heroImage.imageHint}
+          fill
+          priority
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-primary/30" />
       </div>
 
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
-        <AnimateOnScroll
-            animationClassName="animate-fade-in-up"
+        <div
             className="rounded-xl bg-black/20 p-8 backdrop-blur-sm"
         >
             <Badge variant="secondary" className="mb-4 text-sm">
@@ -39,7 +39,7 @@ export default function Hero() {
             <div className="mt-8">
                 <WhatsAppCta text="Chamar Guincho Agora" />
             </div>
-        </AnimateOnScroll>
+        </div>
       </div>
     </section>
   );

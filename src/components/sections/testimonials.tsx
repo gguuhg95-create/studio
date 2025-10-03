@@ -1,9 +1,9 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { AnimateOnScroll } from '../animate-on-scroll';
 import { Star } from 'lucide-react';
 import WhatsAppCta from '../whatsapp-cta';
+import Image from 'next/image';
 
 const testimonials = [
   {
@@ -37,21 +37,21 @@ export default function Testimonials() {
     <section id="depoimentos" className="w-full bg-card py-24 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            <AnimateOnScroll animationClassName="">
+            <div>
                 <h2 className="text-4xl font-headline font-black tracking-tighter sm:text-5xl md:text-6xl">
                     O Que Nossos Clientes Dizem
                 </h2>
-            </AnimateOnScroll>
-            <AnimateOnScroll animationClassName="" delay={200}>
+            </div>
+            <div>
                 <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed">
                     A satisfação de quem confia em nosso trabalho é nossa maior recompensa.
                 </p>
-            </AnimateOnScroll>
+            </div>
         </div>
         <div className="mx-auto mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             testimonial.avatar && (
-              <AnimateOnScroll key={testimonial.name} animationClassName="" delay={index * 150}>
+              <div key={testimonial.name}>
                 <Card className="h-full border-2 border-primary/20 bg-background shadow-lg">
                   <CardContent className="flex h-full flex-col justify-between p-6">
                     <blockquote className="text-lg italic text-foreground/90">
@@ -60,8 +60,7 @@ export default function Testimonials() {
                     <div className="mt-6 flex items-center justify-between">
                         <div className="flex items-center gap-4">
                             <Avatar>
-                                {/* eslint-disable-next-line @next/next/no-img-element */}
-                                <img src={testimonial.avatar.imageUrl} alt={testimonial.avatar.description} data-ai-hint={testimonial.avatar.imageHint} className="aspect-square h-full w-full" loading="lazy" />
+                                <Image src={testimonial.avatar.imageUrl} alt={testimonial.avatar.description} data-ai-hint={testimonial.avatar.imageHint} className="aspect-square h-full w-full" loading="lazy" width={40} height={40}/>
                                 <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                             </Avatar>
                             <span className="font-semibold">{testimonial.name}</span>
@@ -70,14 +69,14 @@ export default function Testimonials() {
                     </div>
                   </CardContent>
                 </Card>
-              </AnimateOnScroll>
+              </div>
             )
           ))}
         </div>
         <div className="mt-16 text-center">
-            <AnimateOnScroll animationClassName="" delay={300}>
+            <div>
                 <WhatsAppCta text="Seja nosso próximo cliente satisfeito!" />
-            </AnimateOnScroll>
+            </div>
         </div>
       </div>
     </section>

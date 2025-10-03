@@ -1,7 +1,7 @@
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { AnimateOnScroll } from '../animate-on-scroll';
 import { Wrench, HeartPulse, Truck, Car } from 'lucide-react';
+import Image from 'next/image';
 
 const services = [
   {
@@ -35,21 +35,21 @@ export default function Services() {
     <section id="servicos" className="w-full py-24 sm:py-32 bg-secondary">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            <AnimateOnScroll animationClassName="">
+            <div>
                 <h2 className="text-4xl font-headline font-black tracking-tighter sm:text-5xl md:text-6xl">
                     Nossos Serviços
                 </h2>
-            </AnimateOnScroll>
-             <AnimateOnScroll animationClassName="" delay={200}>
+            </div>
+             <div>
                 <p className="max-w-[900px] text-foreground/80 md:text-xl/relaxed">
                     Oferecemos uma gama completa de serviços de reboque para atender qualquer necessidade, a qualquer hora.
                 </p>
-            </AnimateOnScroll>
+            </div>
         </div>
         <div className="mx-auto mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service, index) => (
             service.image && (
-              <AnimateOnScroll key={service.title} animationClassName="" delay={index * 100}>
+              <div key={service.title}>
                 <Card className="h-full transform-gpu overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                     <CardHeader>
                         <div className="mb-4 flex items-center gap-4">
@@ -57,13 +57,13 @@ export default function Services() {
                             <CardTitle className="text-xl font-bold">{service.title}</CardTitle>
                         </div>
                         <div className="relative h-40 w-full overflow-hidden rounded-md">
-                            {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img
+                            <Image
                                 src={service.image.imageUrl}
                                 alt={service.image.description}
                                 className="h-full w-full object-cover"
                                 data-ai-hint={service.image.imageHint}
                                 loading="lazy"
+                                fill
                             />
                         </div>
                     </CardHeader>
@@ -71,7 +71,7 @@ export default function Services() {
                         <p className="text-sm text-foreground/70">{service.description}</p>
                     </CardContent>
                 </Card>
-              </AnimateOnScroll>
+              </div>
             )
           ))}
         </div>

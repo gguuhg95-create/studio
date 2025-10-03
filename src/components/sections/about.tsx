@@ -1,5 +1,4 @@
 import { Clock, ShieldCheck, Truck } from 'lucide-react';
-import { AnimateOnScroll } from '../animate-on-scroll';
 import WhatsAppCta from '../whatsapp-cta';
 
 const features = [
@@ -26,26 +25,24 @@ export default function About() {
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-24">
           <div className="flex flex-col justify-center space-y-6">
-            <AnimateOnScroll animationClassName="">
+            <div>
               <h2 className="text-4xl font-headline font-black tracking-tighter text-primary sm:text-5xl md:text-6xl">
                 Seu Resgate Confiável em São Paulo
               </h2>
-            </AnimateOnScroll>
-            <AnimateOnScroll animationClassName="" delay={200}>
+            </div>
+            <div>
               <p className="max-w-[600px] text-foreground/80 md:text-xl/relaxed">
                 Desde 2010, Resgate SP Expresso tem sido a referência em socorro veicular na grande São Paulo. Com mais de 10.000 resgates bem-sucedidos, nossa missão é oferecer tranquilidade e segurança nos momentos mais difíceis. Nossa equipe é treinada para lidar com qualquer situação, de uma simples pane seca a acidentes complexos, garantindo que você e seu veículo estejam em boas mãos.
               </p>
-            </AnimateOnScroll>
-            <AnimateOnScroll animationClassName="" delay={400}>
+            </div>
+            <div>
                 <WhatsAppCta text="Fale com um Especialista" />
-            </AnimateOnScroll>
+            </div>
           </div>
           <div className="space-y-8">
             {features.map((feature, index) => (
-              <AnimateOnScroll
+              <div
                 key={feature.title}
-                animationClassName=""
-                delay={index * 150}
                 className="flex items-start gap-4 group"
               >
                 <div className="rounded-full bg-primary/10 p-3 transition-transform duration-300 group-hover:rotate-6 group-hover:scale-110">
@@ -55,7 +52,7 @@ export default function About() {
                   <h3 className="text-xl font-bold">{feature.title}</h3>
                   <p className="text-foreground/70">{feature.description}</p>
                 </div>
-              </AnimateOnScroll>
+              </div>
             ))}
           </div>
         </div>
