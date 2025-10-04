@@ -80,7 +80,7 @@ export default function Contact() {
               <h3 className="text-2xl font-bold">Ou entre em contato direto:</h3>
               <div className="space-y-2">
                   <p className="flex items-center justify-center lg:justify-start gap-2"><Phone className="h-5 w-5 text-primary"/> (75) 98809-2648 (WhatsApp)</p>
-                  <p className="flex items-center justify-center lg:justify-start gap-2"><MapPin className="h-5 w-5 text-primary"/> Atendimento em toda Grande São Paulo</p>
+                  <p className="flex items-center justify-center lg:justify-start gap-2"><MapPin className="h-5 w-5 text-primary"/> Atendimento em toda Vitória da Conquista e região</p>
               </div>
               <WhatsAppCta text="Chamar Guincho Agora" className="w-full lg:w-auto" />
             </div>

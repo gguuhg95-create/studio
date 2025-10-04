@@ -28,7 +28,7 @@ export default function Hero() {
             Guincho 24h em 30min
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg sm:text-xl text-neutral-200">
-            Pane ou acidente em SP? Cobertura total, rápida e segura. Chegamos até você.
+            Pane ou acidente em Vitória da Conquista? Cobertura total, rápida e segura. Chegamos até você.
           </p>
           <div className="mt-8 w-full flex justify-center">
             <WhatsAppCta text="Chamar Guincho Agora" className="w-full sm:w-auto transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl" />
