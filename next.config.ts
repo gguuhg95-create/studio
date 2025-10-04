@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   compiler: {
-    reactRemoveProperties: process.env.NODE_ENV === 'production',
+    reactRemoveProperties: true,
   },
 };
 
