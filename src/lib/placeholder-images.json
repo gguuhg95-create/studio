@@ -9,7 +9,7 @@
     {
       "id": "service-basic",
       "description": "Illustration of a car with a breakdown.",
-      "imageUrl": "https://images.unsplash.com/photo-1642967773719-1fd6b6fa02c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXIlMjBicmVha2Rvd258ZW58MHx8fHwxNzU5NDYxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "/resgate_basico.webp",
       "imageHint": "car breakdown"
     },
     {
