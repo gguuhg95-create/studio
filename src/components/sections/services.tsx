@@ -25,7 +25,7 @@ const services = [
   {
     icon: <Wrench className="h-8 w-8 text-primary" />,
     title: 'Resgate Rodoviário',
-    description: 'Cobertura completa nas principais rodovias de Vitória da Conquista para garantir sua segurança na estrada.',
+    description: 'Cobertura completa nas principais rodovias da região de Camaçari para garantir sua segurança na estrada.',
     image: PlaceHolderImages.find(img => img.id === 'service-highway'),
   },
 ];

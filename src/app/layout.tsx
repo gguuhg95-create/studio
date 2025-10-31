@@ -8,9 +8,9 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Head from 'next/head';
 
 export const metadata: Metadata = {
-  title: 'Expresso Guincho - Guincho 24h em Vitória da Conquista',
-  description: 'Resgate rápido de veículos em Vitória da Conquista. Atendimento 24 horas, chegamos em até 30 minutos. Guincho para panes, acidentes e mais.',
-  keywords: 'guincho 24h, guincho vitoria da conquista, resgate de veículos, socorro mecânico, reboque vitoria da conquista'
+  title: 'Expresso Guincho - Guincho 24h em Camaçari',
+  description: 'Resgate rápido de veículos em Camaçari. Atendimento 24 horas, chegamos em até 30 minutos. Guincho para panes, acidentes e mais.',
+  keywords: 'guincho 24h, guincho camaçari, resgate de veículos, socorro mecânico, reboque camaçari'
 };
 
 const montserrat = Montserrat({

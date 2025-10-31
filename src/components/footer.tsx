@@ -14,7 +14,7 @@ export default function Footer() {
             Expresso Guincho
           </Link>
           <p className="text-sm">
-            Seu parceiro de confiança para resgates veiculares em Vitória da Conquista, 24 horas por dia.
+            Seu parceiro de confiança para resgates veiculares em Camaçari, 24 horas por dia.
           </p>
         </div>
         <div className="flex flex-col items-start gap-4 md:items-center">
